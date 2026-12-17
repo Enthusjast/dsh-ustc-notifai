@@ -1,0 +1,5 @@
+- insert:
+    - id: ustc-notifai
+      name: dsh-ustc-notifai
+    - id: ustc-notifai-mcp
+      name: dsh-ustc-notifai/mcp-host
